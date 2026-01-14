@@ -37,7 +37,7 @@ if user_choice == comp_choice:
 
 elif user_choice == "Rock":
     if comp_choice == "Paper":
-        print("Pater covers Rock : Computer win")
+        print("Paper covers Rock : Computer win")
     else:
         print("Rock smashes Scissor : You win")
 
@@ -52,13 +52,4 @@ elif user_choice == "Scissor":
         print("Scissor cuts Paper : You win")
     else:
         print("Rock smashes Scissor : Computer win")
-
-
-
-
-
-
-
-
-
 
